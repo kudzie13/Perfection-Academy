@@ -3,7 +3,7 @@
 Static site (HTML, CSS, vanilla JS). No build step, no external fonts, no trackers. Light enough for slow mobile data.
 
 ## Edit
-- Phone/WhatsApp: change `WA` in `js/main.js` and the `tel:` / `wa.me` links in `index.html` (search `263786023537` and `263790853275`).
+- Phone/WhatsApp: change `WA` in `js/main.js` and the `tel:` / `wa.me` links in `index.html` 
 - Content: all in `index.html`. Colours: variables at the top of `css/style.css`.
 - Replace `assets/logo.webp` if the logo changes. Add real class photos later as `<img>` in the hero.
 
